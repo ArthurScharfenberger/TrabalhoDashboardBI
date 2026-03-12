@@ -49,5 +49,5 @@ Este projeto teve como objetivo aplicar na prática os conhecimentos adquiridos 
 
 ## Demonstração
 
-```md
-![Dashboard de Gestão de Vendas](/assets/final.png)
+<img width="1310" height="734" alt="final" src="https://github.com/user-attachments/assets/93bd23ff-ef53-4163-b4bb-f712e47459b6" />
+
