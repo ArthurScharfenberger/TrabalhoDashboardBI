@@ -50,4 +50,4 @@ Este projeto teve como objetivo aplicar na prática os conhecimentos adquiridos 
 ## Demonstração
 
 ```md
-![Dashboard de Gestão de Vendas](./assets/final.png)
+![Dashboard de Gestão de Vendas](/assets/final.png)
